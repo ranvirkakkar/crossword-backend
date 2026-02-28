@@ -9,7 +9,7 @@ const { ensureFuturePuzzles } = require('./services/puzzleSeeder');
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-const allowedOrigins = ['https://our-crossword.netlify.app', 'http://localhost:3000'
+const allowedOrigins = ['https://our-crossword.netlify.app', 'https://our-mini-crossword.netlify.app/', 'http://localhost:3000'
 ];
 
 const corsOptions = {
